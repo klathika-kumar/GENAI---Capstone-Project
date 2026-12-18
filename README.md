@@ -5,8 +5,7 @@ A Retrieval-Augmented Generation (RAG) chat app that answers employee questions 
 # Demo Recording
 
 
-
-Uploading Capstone Project-Batch2-Project 2-Lathika_Kumari.mov…
+https://github.com/user-attachments/assets/288d2c18-bec4-47d3-a9bf-2d511742fb3c
 
 
 ## Features
