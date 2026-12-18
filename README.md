@@ -2,6 +2,13 @@
 
 A Retrieval-Augmented Generation (RAG) chat app that answers employee questions from your company documents (policies, FAQs, etc.) with citations.
 
+# Demo Recording
+
+
+
+Uploading Capstone Project-Batch2-Project 2-Lathika_Kumari.mov…
+
+
 ## Features
 - **Hybrid search**: ChromaDB vector search + BM25 keyword search, merged with Reciprocal Rank Fusion (RRF)
 - **LLM reranking** of candidates, with a relevance threshold to filter out irrelevant results
