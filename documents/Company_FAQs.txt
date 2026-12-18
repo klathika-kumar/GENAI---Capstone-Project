@@ -1,0 +1,25 @@
+Company FAQs - Acme Corp (fictional)
+
+Q: What are the standard working hours?
+A: Core hours are 09:00 to 16:00 local time. Full-time employees work 40 hours per week with flexible start and end times.
+
+Q: Can I work from home?
+A: Yes. Employees may work remotely up to 3 days per week with manager approval. Fully remote arrangements need approval from HR.
+
+Q: When is payday?
+A: Salaries are paid on the last working day of each month by direct bank deposit.
+
+Q: How do I request IT support?
+A: Contact the IT Helpdesk at helpdesk@acme.example or dial extension 1234. Urgent issues are handled within 4 business hours.
+
+Q: How do I update my personal or bank details?
+A: Use the HR self-service portal under "My Profile". Changes to bank details take effect from the next payroll cycle.
+
+Q: Where can I find my payslips?
+A: Payslips are available in the HR self-service portal under "Payroll" from the 25th of each month.
+
+Q: Does the company offer learning and development support?
+A: Each employee has an annual learning budget of 1,000 USD for courses, books and certifications, subject to manager approval.
+
+Q: What public holidays does the company observe?
+A: The company observes 10 public holidays each year. The full list is published in January on the intranet.

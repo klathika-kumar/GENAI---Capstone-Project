@@ -1,0 +1,10 @@
+IT Policy - Acme Corp (fictional)
+
+Passwords
+Passwords must be at least 14 characters and are never to be shared. Multi-factor authentication is mandatory for all company systems.
+
+Devices
+Only company-approved laptops may access internal systems. Lost or stolen devices must be reported to the IT Helpdesk within 2 hours.
+
+Software
+Install software only from the company catalog. Personal cloud storage must not be used for company data.
